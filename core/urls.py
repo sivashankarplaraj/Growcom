@@ -6,6 +6,10 @@ from .views import (
     CategoryDetailView,
     ProductListView,
     ProductDetailView,
+    cart_detail,
+    cart_add,
+    cart_update,
+    cart_remove,
 )
 
 app_name = "core"
@@ -17,4 +21,9 @@ urlpatterns = [
     path("category/<slug:slug>/", CategoryDetailView.as_view(), name="category_detail"),
     path("products/", ProductListView.as_view(), name="product_list"),
     path("product/<slug:slug>/", ProductDetailView.as_view(), name="product_detail"),
+    # Cart
+    path("cart/", cart_detail, name="cart_detail"),
+    path("cart/add/<int:product_id>/", cart_add, name="cart_add"),
+    path("cart/update/<int:product_id>/", cart_update, name="cart_update"),
+    path("cart/remove/<int:product_id>/", cart_remove, name="cart_remove"),
 ]

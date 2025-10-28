@@ -12,6 +12,14 @@
         <input class="form-control me-2" name="q" type="search" placeholder="Search products" aria-label="Search">
         <button class="btn btn-outline-success" type="submit">Search</button>
       </form>
+      <ul class="navbar-nav ms-3">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'core:cart_detail' %}">
+            Cart
+            {% if cart_count %}<span class="badge bg-primary ms-1">{{ cart_count }}</span>{% endif %}
+          </a>
+        </li>
+      </ul>
     </div>
   </div>
 </nav>

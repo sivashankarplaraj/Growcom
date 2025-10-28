@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3 mb-0">Your Cart</h1>
+    <div>
+      <span class="badge bg-secondary">Items: {{ cart_count }}</span>
+      <span class="badge bg-primary">Total: ₹{{ total }}</span>
+    </div>
+  </div>
+
+  {% if lines %}
+  <div class="table-responsive">
+    <table class="table align-middle">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th style="width: 160px;">Quantity</th>
+          <th class="text-end">Line total</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for line in lines %}
+        <tr>
+          <td>
+            <a href="{% url 'core:product_detail' slug=line.product.slug %}">{{ line.product.name }}</a>
+            <div class="text-muted small">₹{{ line.product.price }}</div>
+          </td>
+          <td>
+            <form class="d-flex gap-2" method="post" action="{% url 'core:cart_update' product_id=line.product.id %}">
+              {% csrf_token %}
+              <input type="number" name="qty" value="{{ line.qty }}" min="1" max="99" class="form-control form-control-sm" style="width: 80px;"/>
+              <button type="submit" class="btn btn-sm btn-outline-secondary">Update</button>
+            </form>
+          </td>
+          <td class="text-end">₹{{ line.line_total }}</td>
+          <td class="text-end">
+            <form method="post" action="{% url 'core:cart_remove' product_id=line.product.id %}">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-sm btn-outline-danger">Remove</button>
+            </form>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+      <tfoot>
+        <tr>
+          <th colspan="2" class="text-end">Total</th>
+          <th class="text-end">₹{{ total }}</th>
+          <th></th>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+  <div class="d-flex justify-content-end gap-2 mt-3">
+    <a href="/products/" class="btn btn-outline-secondary">Continue shopping</a>
+    <a href="#" class="btn btn-primary disabled" aria-disabled="true">Proceed to checkout (coming soon)</a>
+  </div>
+  {% else %}
+  <div class="alert alert-info">Your cart is empty. <a href="/products/">Browse products</a> to add items.</div>
+  {% endif %}
+</div>
+{% endblock %}

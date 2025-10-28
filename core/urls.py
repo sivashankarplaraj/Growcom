@@ -1,7 +1,9 @@
 from django.urls import path
+from .views import HomeView, healthcheck
 
 app_name = "core"
 
 urlpatterns = [
-    # placeholder for core routes (home, healthcheck to be added next)
+    path("", HomeView.as_view(), name="home"),
+    path("healthz/", healthcheck, name="healthcheck"),
 ]

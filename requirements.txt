@@ -4,8 +4,7 @@ Django==5.2.7
 # Configuration and environment
 django-environ>=0.11
 
-# Frontend development (Tailwind workflow)
-django-tailwind>=3.8
+# Dev convenience (live reload)
 django-browser-reload>=1.12
 
 # Payments (Stripe SDK)

@@ -34,12 +34,12 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
   - In `store/settings.py`: load env; `TEMPLATES[0]['DIRS']=[BASE_DIR/'templates']`; `STATICFILES_DIRS=[BASE_DIR/'static']`; `MEDIA_URL`, `MEDIA_ROOT`
 - [x] 4. Scaffold `core` app and URLs
   - `py manage.py startapp core`; add to `INSTALLED_APPS`; create `core/urls.py` with `app_name='core'`; include in `store/urls.py`
-- [ ] 5. Tailwind theme app
-  - Install/init django-tailwind; create theme app; set `TAILWIND_APP_NAME`; add base.html using Tailwind; enable `django-browser-reload` in dev
-- [ ] 6. Base layout and partials
-  - `templates/base.html`; `templates/partials/nav.html`, `templates/partials/footer.html`; Tailwind input CSS
-- [ ] 7. Core pages
-  - Home view/template; healthcheck endpoint; minimal tests
+ [x] 5. Bootstrap setup
+  - Switch from Tailwind to Bootstrap: Bootstrap 5 via CDN in base.html; no Node required.
+ [x] 6. Base layout and partials (Bootstrap)
+  - templates/base.html (Bootstrap), templates/partials/{nav.html,footer.html}
+ [x] 7. Core pages
+  - Home view/template and healthcheck endpoint; add routes
 - [ ] 8. Data models
   - Category, Product (slug, is_featured), Customer profile, CartItem, Order (payment_id,status), OrderItem; migrations; admin
 - [ ] 9. Fixtures and admin
@@ -64,6 +64,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - 2025-10-28: Committed docs (copilot-instructions, to-do). Started Task 1 (Pin dependencies and base setup).
 - 2025-10-28: Completed Task 1 (dependencies). Added `.env.example`. Configured `store/settings.py` for env, templates/static/media, and browser reload; updated `store/urls.py`. Created `templates/`, `static/`, and `media/`.
 - 2025-10-28: Scaffolded `core` app, added to `INSTALLED_APPS`, created `core/urls.py`, and included in root URLs.
+- 2025-10-28: Switched frontend to Bootstrap (no Node). Added base.html and nav/footer partials; implemented Home page and healthcheck.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

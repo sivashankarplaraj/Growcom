@@ -46,6 +46,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # Dev convenience (live browser reload)
     'django_browser_reload',
+    # Local apps
+    'core',
 ]
 
 MIDDLEWARE = [

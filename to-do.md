@@ -32,7 +32,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
   - Keys: DJANGO_SECRET_KEY, DEBUG, ALLOWED_HOSTS, DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PUBLISHABLE_KEY, STRIPE_WEBHOOK_SECRET
 - [x] 3. Configure settings for env/static/templates
   - In `store/settings.py`: load env; `TEMPLATES[0]['DIRS']=[BASE_DIR/'templates']`; `STATICFILES_DIRS=[BASE_DIR/'static']`; `MEDIA_URL`, `MEDIA_ROOT`
-- [ ] 4. Scaffold `core` app and URLs
+- [x] 4. Scaffold `core` app and URLs
   - `py manage.py startapp core`; add to `INSTALLED_APPS`; create `core/urls.py` with `app_name='core'`; include in `store/urls.py`
 - [ ] 5. Tailwind theme app
   - Install/init django-tailwind; create theme app; set `TAILWIND_APP_NAME`; add base.html using Tailwind; enable `django-browser-reload` in dev
@@ -63,6 +63,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - 2025-10-28: Initialized planning. Decisions recorded: first app `core`, Tailwind via django-tailwind, Stripe (UK). Created `to-do.md` and updated `.github/copilot-instructions.md` to reflect current scaffold and conventions.
 - 2025-10-28: Committed docs (copilot-instructions, to-do). Started Task 1 (Pin dependencies and base setup).
 - 2025-10-28: Completed Task 1 (dependencies). Added `.env.example`. Configured `store/settings.py` for env, templates/static/media, and browser reload; updated `store/urls.py`. Created `templates/`, `static/`, and `media/`.
+- 2025-10-28: Scaffolded `core` app, added to `INSTALLED_APPS`, created `core/urls.py`, and included in root URLs.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

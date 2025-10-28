@@ -38,11 +38,8 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
   - Switch from Tailwind to Bootstrap: Bootstrap 5 via CDN in base.html; no Node required.
  [x] 6. Base layout and partials (Bootstrap)
   - templates/base.html (Bootstrap), templates/partials/{nav.html,footer.html}
- [x] 7. Core pages
-  - Home view/template and healthcheck endpoint; add routes
+ [x] 8. Data models
 - [ ] 8. Data models
-  - Category, Product (slug, is_featured), Customer profile, CartItem, Order (payment_id,status), OrderItem; migrations; admin
-- [ ] 9. Fixtures and admin
   - Seed categories/products fixtures; register and tune admin (list_display/search)
 - [ ] 10. Catalog features
   - List/detail/search/pagination; templates and URLs; tests
@@ -65,6 +62,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - 2025-10-28: Completed Task 1 (dependencies). Added `.env.example`. Configured `store/settings.py` for env, templates/static/media, and browser reload; updated `store/urls.py`. Created `templates/`, `static/`, and `media/`.
 - 2025-10-28: Scaffolded `core` app, added to `INSTALLED_APPS`, created `core/urls.py`, and included in root URLs.
 - 2025-10-28: Switched frontend to Bootstrap (no Node). Added base.html and nav/footer partials; implemented Home page and healthcheck.
+- 2025-10-28: Implemented data models and admin (Category, Product, Customer, CartItem, Order, OrderItem). Created migrations and applied them.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

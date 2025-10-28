@@ -9,5 +9,6 @@ django-browser-reload>=1.12
 
 # Payments (Stripe SDK)
 stripe>=5
+Pillow>=10
 
 # Note: Versions for add-ons are set with safe lower-bounds; we'll lock exact versions in a constraints file after the first successful install on the target environment.

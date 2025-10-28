@@ -26,7 +26,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 11) Deploy prep
 
 ## Task Board
-- [ ] 1. Pin dependencies and base setup
+- [x] 1. Pin dependencies and base setup
   - Update `requirements.txt` to pin: Django~=5.2, django-environ, django-tailwind, django-browser-reload, stripe
 - [ ] 2. Create `.env.example`
   - Keys: DJANGO_SECRET_KEY, DEBUG, ALLOWED_HOSTS, DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PUBLISHABLE_KEY, STRIPE_WEBHOOK_SECRET

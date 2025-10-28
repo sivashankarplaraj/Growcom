@@ -28,9 +28,9 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 ## Task Board
 - [x] 1. Pin dependencies and base setup
   - Update `requirements.txt` to pin: Django~=5.2, django-environ, django-tailwind, django-browser-reload, stripe
-- [ ] 2. Create `.env.example`
+- [x] 2. Create `.env.example`
   - Keys: DJANGO_SECRET_KEY, DEBUG, ALLOWED_HOSTS, DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PUBLISHABLE_KEY, STRIPE_WEBHOOK_SECRET
-- [ ] 3. Configure settings for env/static/templates
+- [x] 3. Configure settings for env/static/templates
   - In `store/settings.py`: load env; `TEMPLATES[0]['DIRS']=[BASE_DIR/'templates']`; `STATICFILES_DIRS=[BASE_DIR/'static']`; `MEDIA_URL`, `MEDIA_ROOT`
 - [ ] 4. Scaffold `core` app and URLs
   - `py manage.py startapp core`; add to `INSTALLED_APPS`; create `core/urls.py` with `app_name='core'`; include in `store/urls.py`
@@ -62,6 +62,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 ## Progress Log
 - 2025-10-28: Initialized planning. Decisions recorded: first app `core`, Tailwind via django-tailwind, Stripe (UK). Created `to-do.md` and updated `.github/copilot-instructions.md` to reflect current scaffold and conventions.
 - 2025-10-28: Committed docs (copilot-instructions, to-do). Started Task 1 (Pin dependencies and base setup).
+- 2025-10-28: Completed Task 1 (dependencies). Added `.env.example`. Configured `store/settings.py` for env, templates/static/media, and browser reload; updated `store/urls.py`. Created `templates/`, `static/`, and `media/`.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

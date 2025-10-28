@@ -1,0 +1,32 @@
+[
+  {
+    "model": "core.category",
+    "pk": 1,
+    "fields": {"name": "Rice & Grains", "slug": "rice-grains", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  },
+  {
+    "model": "core.category",
+    "pk": 2,
+    "fields": {"name": "Spices", "slug": "spices", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  },
+  {
+    "model": "core.category",
+    "pk": 3,
+    "fields": {"name": "Snacks", "slug": "snacks", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  },
+  {
+    "model": "core.category",
+    "pk": 4,
+    "fields": {"name": "Beverages", "slug": "beverages", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  },
+  {
+    "model": "core.category",
+    "pk": 5,
+    "fields": {"name": "Fresh Produce", "slug": "fresh-produce", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  },
+  {
+    "model": "core.category",
+    "pk": 6,
+    "fields": {"name": "Dairy", "slug": "dairy", "image": null, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}
+  }
+]

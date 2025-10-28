@@ -27,23 +27,28 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 
 ## Task Board
 - [x] 1. Pin dependencies and base setup
-  - Update `requirements.txt` to pin: Django~=5.2, django-environ, django-tailwind, django-browser-reload, stripe
+  - Update `requirements.txt` to pin: Django~=5.2, django-environ, django-browser-reload, stripe
 - [x] 2. Create `.env.example`
   - Keys: DJANGO_SECRET_KEY, DEBUG, ALLOWED_HOSTS, DATABASE_URL, STRIPE_SECRET_KEY, STRIPE_PUBLISHABLE_KEY, STRIPE_WEBHOOK_SECRET
 - [x] 3. Configure settings for env/static/templates
   - In `store/settings.py`: load env; `TEMPLATES[0]['DIRS']=[BASE_DIR/'templates']`; `STATICFILES_DIRS=[BASE_DIR/'static']`; `MEDIA_URL`, `MEDIA_ROOT`
 - [x] 4. Scaffold `core` app and URLs
   - `py manage.py startapp core`; add to `INSTALLED_APPS`; create `core/urls.py` with `app_name='core'`; include in `store/urls.py`
- [x] 5. Bootstrap setup
-  - Switch from Tailwind to Bootstrap: Bootstrap 5 via CDN in base.html; no Node required.
- [x] 6. Base layout and partials (Bootstrap)
-  - templates/base.html (Bootstrap), templates/partials/{nav.html,footer.html}
- [x] 8. Data models
-- [ ] 8. Data models
-  - Seed categories/products fixtures; register and tune admin (list_display/search)
- [x] 10. Catalog features
-  - List/detail/search/pagination; templates and URLs; tests
+- [x] 5. Bootstrap setup
+  - Bootstrap 5 via CDN in base.html; no Node required.
+- [x] 6. Base layout and partials (Bootstrap)
+  - `templates/base.html` (Bootstrap), `templates/partials/{nav.html,footer.html}`
+- [x] 7. Core pages
+  - Home view/template and healthcheck endpoint; routes
+- [x] 8. Data models
+  - Category, Product (slug, is_featured), Customer profile, CartItem, Order (payment_id,status), OrderItem; migrations; admin
+- [x] 9. Fixtures and admin
+  - Seed fixtures for categories/products; admin already configured
+- [x] 10. Catalog features
+  - List/detail/search/pagination; templates and URLs
+- [ ] 11. Cart & checkout
   - Session cart endpoints (add/remove/update); totals; checkout forms
+- [ ] 12. Stripe integration
   - Create Checkout Session; success/cancel views; webhook with signature verify; idempotent Order.status update
 - [ ] 13. Orders UX
   - Order history; admin actions; email templates (stub)
@@ -52,7 +57,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - [ ] 15. Deploy prep
   - collectstatic; Gunicorn config; sample Nginx; prod settings
 - [ ] 16. Documentation
-  - Update README with dev flow (Tailwind dev server), Stripe keys, app layout; keep this file updated
+  - Update README with dev/run flow, Stripe keys, app layout; keep this file updated
 
 ## Progress Log
 - 2025-10-28: Initialized planning. Decisions recorded: first app `core`, Tailwind via django-tailwind, Stripe (UK). Created `to-do.md` and updated `.github/copilot-instructions.md` to reflect current scaffold and conventions.
@@ -62,6 +67,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - 2025-10-28: Switched frontend to Bootstrap (no Node). Added base.html and nav/footer partials; implemented Home page and healthcheck.
 - 2025-10-28: Implemented data models and admin (Category, Product, Customer, CartItem, Order, OrderItem). Created migrations and applied them.
 - 2025-10-28: Added catalog browsing: category list/detail (paginated), product list (search + pagination), product detail; wired URLs and templates.
+- 2025-10-28: Seeded fixtures for categories and products; verified `loaddata` loads 6 categories and 12 products successfully.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

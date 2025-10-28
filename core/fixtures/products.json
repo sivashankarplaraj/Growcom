@@ -1,0 +1,19 @@
+[
+  {"model": "core.product", "pk": 1, "fields": {"category": 1, "name": "Basmati Rice 5kg", "slug": "basmati-rice-5kg", "description": "Premium long-grain basmati rice.", "price": "14.99", "stock": 50, "image": null, "is_featured": true, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 2, "fields": {"category": 1, "name": "Atta Flour 5kg", "slug": "atta-flour-5kg", "description": "Whole wheat flour for chapatis.", "price": "8.49", "stock": 40, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+
+  {"model": "core.product", "pk": 3, "fields": {"category": 2, "name": "Turmeric Powder 200g", "slug": "turmeric-powder-200g", "description": "Bright, earthy turmeric powder.", "price": "2.99", "stock": 120, "image": null, "is_featured": true, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 4, "fields": {"category": 2, "name": "Garam Masala 100g", "slug": "garam-masala-100g", "description": "Aromatic spice blend.", "price": "3.49", "stock": 100, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+
+  {"model": "core.product", "pk": 5, "fields": {"category": 3, "name": "Masala Chips 150g", "slug": "masala-chips-150g", "description": "Crispy chips with masala seasoning.", "price": "1.79", "stock": 200, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 6, "fields": {"category": 3, "name": "Murukku 200g", "slug": "murukku-200g", "description": "South Indian crunchy snack.", "price": "2.49", "stock": 180, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+
+  {"model": "core.product", "pk": 7, "fields": {"category": 4, "name": "Masala Chai 250g", "slug": "masala-chai-250g", "description": "Spiced tea blend.", "price": "4.99", "stock": 90, "image": null, "is_featured": true, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 8, "fields": {"category": 4, "name": "Mango Juice 1L", "slug": "mango-juice-1l", "description": "Refreshing mango drink.", "price": "2.29", "stock": 130, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+
+  {"model": "core.product", "pk": 9, "fields": {"category": 5, "name": "Coriander Bunch", "slug": "coriander-bunch", "description": "Fresh coriander leaves.", "price": "0.99", "stock": 60, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 10, "fields": {"category": 5, "name": "Okra 500g", "slug": "okra-500g", "description": "Fresh lady finger.", "price": "1.99", "stock": 70, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+
+  {"model": "core.product", "pk": 11, "fields": {"category": 6, "name": "Paneer 250g", "slug": "paneer-250g", "description": "Fresh Indian cottage cheese.", "price": "2.99", "stock": 80, "image": null, "is_featured": true, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}},
+  {"model": "core.product", "pk": 12, "fields": {"category": 6, "name": "Yogurt 500g", "slug": "yogurt-500g", "description": "Natural yogurt.", "price": "1.49", "stock": 90, "image": null, "is_featured": false, "created_at": "2025-10-28T00:00:00Z", "updated_at": "2025-10-28T00:00:00Z"}}
+]

@@ -41,11 +41,9 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
  [x] 8. Data models
 - [ ] 8. Data models
   - Seed categories/products fixtures; register and tune admin (list_display/search)
-- [ ] 10. Catalog features
+ [x] 10. Catalog features
   - List/detail/search/pagination; templates and URLs; tests
-- [ ] 11. Cart & checkout
   - Session cart endpoints (add/remove/update); totals; checkout forms
-- [ ] 12. Stripe integration
   - Create Checkout Session; success/cancel views; webhook with signature verify; idempotent Order.status update
 - [ ] 13. Orders UX
   - Order history; admin actions; email templates (stub)
@@ -63,6 +61,7 @@ This file tracks micro-tasks, decisions, and progress. Update as we build; log a
 - 2025-10-28: Scaffolded `core` app, added to `INSTALLED_APPS`, created `core/urls.py`, and included in root URLs.
 - 2025-10-28: Switched frontend to Bootstrap (no Node). Added base.html and nav/footer partials; implemented Home page and healthcheck.
 - 2025-10-28: Implemented data models and admin (Category, Product, Customer, CartItem, Order, OrderItem). Created migrations and applied them.
+- 2025-10-28: Added catalog browsing: category list/detail (paginated), product list (search + pagination), product detail; wired URLs and templates.
 
 ## Notes
 - Avoid creating an app named `store` (clashes with project package).

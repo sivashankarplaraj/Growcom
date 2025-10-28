@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block title %}{{ product.name }} · Growcom{% endblock %}
+{% block content %}
+  <div class="row g-4">
+    <div class="col-md-5">
+      {% if product.image %}
+      <img src="{{ product.image.url }}" class="img-fluid rounded border" alt="{{ product.name }}">
+      {% else %}
+      <div class="border rounded p-5 text-center text-muted">No image</div>
+      {% endif %}
+    </div>
+    <div class="col-md-7">
+      <h1>{{ product.name }}</h1>
+      <p class="text-muted">Category: <a href="{% url 'core:category_detail' product.category.slug %}">{{ product.category.name }}</a></p>
+      <p class="lead">£{{ product.price }}</p>
+      <p>{{ product.description }}</p>
+      <div class="d-grid d-sm-inline">
+        <a class="btn btn-primary" href="#" role="button">Add to cart</a>
+      </div>
+    </div>
+  </div>
+{% endblock %}

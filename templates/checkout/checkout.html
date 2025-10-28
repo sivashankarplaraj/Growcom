@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-4">
+  <h1 class="h3 mb-3">Checkout</h1>
+
+  <div class="row g-4">
+    <div class="col-lg-7">
+      <form method="post" class="card">
+        <div class="card-body">
+          {% csrf_token %}
+          <div class="mb-3">
+            <label class="form-label">Full name</label>
+            {{ form.full_name|as_widget:attrs }}
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            {{ form.email }}
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone</label>
+            {{ form.phone }}
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Address</label>
+            {{ form.address }}
+          </div>
+          <div class="row">
+            <div class="col-md-8 mb-3">
+              <label class="form-label">City</label>
+              {{ form.city }}
+            </div>
+            <div class="col-md-4 mb-3">
+              <label class="form-label">Pincode</label>
+              {{ form.pincode }}
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Place order and continue to payment</button>
+        </div>
+      </form>
+    </div>
+    <div class="col-lg-5">
+      <div class="card">
+        <div class="card-header">Order summary</div>
+        <ul class="list-group list-group-flush">
+          {% for line in lines %}
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <div>
+              <div>{{ line.product.name }}</div>
+              <div class="text-muted small">₹{{ line.product.price }} × {{ line.qty }}</div>
+            </div>
+            <div>₹{{ line.line_total }}</div>
+          </li>
+          {% endfor %}
+          <li class="list-group-item d-flex justify-content-between align-items-center">
+            <strong>Total</strong>
+            <strong>₹{{ total }}</strong>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

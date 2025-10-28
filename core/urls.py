@@ -10,6 +10,8 @@ from .views import (
     cart_add,
     cart_update,
     cart_remove,
+    checkout,
+    payment_pending,
 )
 
 app_name = "core"
@@ -26,4 +28,7 @@ urlpatterns = [
     path("cart/add/<int:product_id>/", cart_add, name="cart_add"),
     path("cart/update/<int:product_id>/", cart_update, name="cart_update"),
     path("cart/remove/<int:product_id>/", cart_remove, name="cart_remove"),
+    # Checkout
+    path("checkout/", checkout, name="checkout"),
+    path("payment/pending/<int:order_id>/", payment_pending, name="payment_pending"),
 ]

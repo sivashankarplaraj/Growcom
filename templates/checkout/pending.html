@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container py-5 text-center">
+  <h1 class="h4">Order {{ order.id }} created</h1>
+  <p class="lead">Payment is not configured yet. In the next step, we'll redirect you to Stripe Checkout.</p>
+  <a href="/" class="btn btn-primary">Back to home</a>
+</div>
+{% endblock %}

@@ -7,7 +7,7 @@
     <h1 class="h3 mb-0">Your Cart</h1>
     <div>
       <span class="badge bg-secondary">Items: {{ cart_count }}</span>
-      <span class="badge bg-primary">Total: ₹{{ total }}</span>
+      <span class="badge bg-primary">Total: £{{ total }}</span>
     </div>
   </div>
 
@@ -27,7 +27,7 @@
         <tr>
           <td>
             <a href="{% url 'core:product_detail' slug=line.product.slug %}">{{ line.product.name }}</a>
-            <div class="text-muted small">₹{{ line.product.price }}</div>
+            <div class="text-muted small">£{{ line.product.price }}</div>
           </td>
           <td>
             <form class="d-flex gap-2" method="post" action="{% url 'core:cart_update' product_id=line.product.id %}">
@@ -36,7 +36,7 @@
               <button type="submit" class="btn btn-sm btn-outline-secondary">Update</button>
             </form>
           </td>
-          <td class="text-end">₹{{ line.line_total }}</td>
+          <td class="text-end">£{{ line.line_total }}</td>
           <td class="text-end">
             <form method="post" action="{% url 'core:cart_remove' product_id=line.product.id %}">
               {% csrf_token %}
@@ -49,7 +49,7 @@
       <tfoot>
         <tr>
           <th colspan="2" class="text-end">Total</th>
-          <th class="text-end">₹{{ total }}</th>
+          <th class="text-end">£{{ total }}</th>
           <th></th>
         </tr>
       </tfoot>
@@ -58,7 +58,7 @@
 
   <div class="d-flex justify-content-end gap-2 mt-3">
     <a href="/products/" class="btn btn-outline-secondary">Continue shopping</a>
-    <a href="#" class="btn btn-primary disabled" aria-disabled="true">Proceed to checkout (coming soon)</a>
+    <a href="{% url 'core:checkout' %}" class="btn btn-primary">Proceed to checkout</a>
   </div>
   {% else %}
   <div class="alert alert-info">Your cart is empty. <a href="/products/">Browse products</a> to add items.</div>

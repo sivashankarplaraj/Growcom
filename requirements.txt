@@ -1,0 +1,14 @@
+# Base framework
+Django==5.2.7
+
+# Configuration and environment
+django-environ>=0.11
+
+# Frontend development (Tailwind workflow)
+django-tailwind>=3.8
+django-browser-reload>=1.12
+
+# Payments (Stripe SDK)
+stripe>=5
+
+# Note: Versions for add-ons are set with safe lower-bounds; we'll lock exact versions in a constraints file after the first successful install on the target environment.

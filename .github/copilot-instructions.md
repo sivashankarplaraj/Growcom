@@ -21,6 +21,13 @@ This repo contains a Django project scaffold named `store` (created with `django
 - Secrets/config via `.env` (per README). Prefer `django-environ` and keep a `.env.example` checked in.
 
 ## Minimal setup and run (Windows PowerShell)
+- Ensure virtual environment is active
+  - Create once (if missing):
+    - `py -m venv .venv`
+  - Activate for current session:
+    - `./.venv/Scripts/Activate.ps1`
+  - Install deps:
+    - `pip install -r requirements.txt`
 - Create app and wire it (already done for `core`):
   - New apps: `py manage.py startapp catalog` then add to `INSTALLED_APPS` and include URLs.
 - Project settings tweaks (already applied in `store/settings.py`):
